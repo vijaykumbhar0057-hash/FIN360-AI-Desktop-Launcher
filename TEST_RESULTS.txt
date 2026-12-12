@@ -1,0 +1,60 @@
+Consolidated v5.0.2 release verification
+Environment: Linux / Python / Tkinter under Xvfb; isolated fixtures.
+
+test_all_ten (test_launcher.CatalogTests.test_all_ten) ... ok
+test_browser_escaping (test_launcher.CatalogTests.test_browser_escaping) ... ok
+test_diagnostic (test_launcher.CatalogTests.test_diagnostic) ... ok
+test_empty (test_launcher.CatalogTests.test_empty) ... ok
+test_escape_open (test_launcher.CatalogTests.test_escape_open) ... ok
+test_ignore_legacy (test_launcher.CatalogTests.test_ignore_legacy) ... ok
+test_ignore_lockfile (test_launcher.CatalogTests.test_ignore_lockfile) ... ok
+test_ignores_old_stage (test_launcher.CatalogTests.test_ignores_old_stage) ... ok
+test_m10_priority (test_launcher.CatalogTests.test_m10_priority) ... ok
+test_missing_open (test_launcher.CatalogTests.test_missing_open) ... ok
+test_module1_special (test_launcher.CatalogTests.test_module1_special) ... ok
+test_nested_report (test_launcher.CatalogTests.test_nested_report) ... ok
+test_no_cross_module (test_launcher.CatalogTests.test_no_cross_module) ... ok
+test_no_template (test_launcher.CatalogTests.test_no_template) ... ok
+test_old_config_untouched (test_launcher.CatalogTests.test_old_config_untouched) ... ok
+test_pbix_priority (test_launcher.CatalogTests.test_pbix_priority) ... ok
+test_removed_after_scan (test_launcher.CatalogTests.test_removed_after_scan) ... ok
+test_resources_only (test_launcher.CatalogTests.test_resources_only) ... ok
+test_symlink_escape (test_launcher.CatalogTests.test_symlink_escape) ... ok
+test_archive_restore (test_v5.MigrationTests.test_archive_restore) ... ok
+test_restore_no_overwrite (test_v5.MigrationTests.test_restore_no_overwrite) ... ok
+test_40 (test_v5.UpgradeTests.test_40) ... ok
+test_future (test_v5.UpgradeTests.test_future) ... ok
+test_future_old_stage (test_v5.UpgradeTests.test_future_old_stage) ... ok
+test_missing_app (test_v5.UpgradeTests.test_missing_app) ... ok
+test_no_external_stop (test_v5.UpgradeTests.test_no_external_stop) ... ok
+test_occupied_refusal (test_v5.UpgradeTests.test_occupied_refusal) ... ok
+test_other_credit_variant (test_v5.UpgradeTests.test_other_credit_variant) ... ok
+test_port (test_v5.UpgradeTests.test_port) ... ok
+test_start_stop (test_v5.UpgradeTests.test_start_stop) ... ok
+test_unknown_app (test_v5.UpgradeTests.test_unknown_app) ... ok
+test_alias_directory (test_m2_fix.Module2Tests.test_alias_directory) ... ok
+test_corrupt_config (test_m2_fix.Module2Tests.test_corrupt_config) ... ok
+test_credit_alias (test_m2_fix.Module2Tests.test_credit_alias) ... ok
+test_exclude_archives_and_other_module (test_m2_fix.Module2Tests.test_exclude_archives_and_other_module) ... ok
+test_invalid_link (test_m2_fix.Module2Tests.test_invalid_link) ... ok
+test_link_persistence_and_removal (test_m2_fix.Module2Tests.test_link_persistence_and_removal) ... ok
+test_live_status (test_m2_fix.Module2Tests.test_live_status) ... ok
+test_preferred (test_m2_fix.Module2Tests.test_preferred) ... ok
+test_zero_padded (test_m2_fix.Module2Tests.test_zero_padded) ... ok
+test_html_preserved (test_m2_layout.LayoutTests.test_html_preserved) ... ok
+test_link_only (test_m2_layout.LayoutTests.test_link_only) ... ok
+test_link_priority (test_m2_layout.LayoutTests.test_link_priority) ... ok
+test_live_count (test_m2_layout.LayoutTests.test_live_count) ... ok
+test_live_preferred (test_m2_layout.LayoutTests.test_live_preferred) ... ok
+test_missing_link (test_m2_layout.LayoutTests.test_missing_link) ... ok
+test_no_duplicate_link (test_m2_layout.LayoutTests.test_no_duplicate_link) ... ok
+test_no_live_fake (test_m2_layout.LayoutTests.test_no_live_fake) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 0.276s
+
+OK
+
+GUI smoke test passed
+
+Windows shortcut, Power BI and live financial apps not retested here.

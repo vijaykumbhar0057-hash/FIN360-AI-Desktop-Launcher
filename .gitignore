@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+output/
+install_inventory.txt
+*.log
+.venv/
+*.lnk
+
+*.local.json
+backups/
+*.sqlite
+*.sqlite3
+*.db
+*.xlsx
+*.pbix
+.env
